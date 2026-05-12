@@ -3,7 +3,7 @@
 
 class anak{
     public:
-    
+    string nama;
 };
 
 #endif
