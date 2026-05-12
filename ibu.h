@@ -13,6 +13,9 @@ class ibu{
     ibu(string pNama) :nama(pNama){
         cout << "Ibu \"" << nama << "\" tidak ada\n";
     }
+    ~ibu(){
+        
+    }
 };
 #endif
 
