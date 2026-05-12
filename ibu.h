@@ -14,7 +14,7 @@ class ibu{
         cout << "Ibu \"" << nama << "\" tidak ada\n";
     }
     ~ibu(){
-        
+        cout << "Ibu \"" << nama << "\" tidak ada \n";
     }
 };
 #endif
