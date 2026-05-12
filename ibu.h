@@ -2,6 +2,7 @@
 #define IBU_H
 #include <vector> 
 #include <iostream>
+#include "anak.h"
 using namespace std;
 
 class ibu{
@@ -10,7 +11,7 @@ class ibu{
     vector<anak*> daftar_anak;
 
     ibu(string pNama) :nama(pNama){
-        
+
     }
 };
 #endif
