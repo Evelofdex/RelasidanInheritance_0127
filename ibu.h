@@ -22,7 +22,7 @@ class ibu{
 };
 
 void ibu::tambahAnak(anak* pAnak){
-
+    daftar_anak.push_back(pAnak);
 }
 
 #endif
